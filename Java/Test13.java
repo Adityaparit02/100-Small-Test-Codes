@@ -1,0 +1,7 @@
+import java.util.*;
+public class Test13 {
+ public static void main(String[] args) {
+  Scanner sc=new Scanner(System.in);
+  int n=Math.abs(sc.nextInt()),s=0; while(n>0){s+=n%10;n/=10;} System.out.println(s);
+ }
+}
