@@ -1,0 +1,9 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <ctype.h>
+#include <math.h>
+int main(void){
+int n,x,e=0,o=0; scanf("%d",&n); for(int i=0;i<n;i++){scanf("%d",&x);if(x%2==0)e++;else o++;} printf("%d %d\n",e,o);
+return 0;
+}
